@@ -1,0 +1,8 @@
+db.url=<LOCAL_DATABASE_URL>
+db.username=<LOCAL_DATABASE_USERNAME>
+db.password=<LOCAL_DATABASE_PASSWORD>
+db.minimumIdle=5
+db.maximumPoolSize=20
+db.connectionTimeout=30000
+db.validationTimeout=5000
+db.connectionTestQuery=SELECT 1

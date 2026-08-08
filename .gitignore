@@ -1,0 +1,36 @@
+# Local secrets and environment-specific configuration
+**/src/main/resources/db.properties
+**/src/test/resources/db.properties
+**/src/test/**/db.properties
+**/db.properties
+.env
+.env.*
+!.env.example
+*authorization-code*
+
+# Build output and dependencies
+**/target/
+**/node_modules/
+**/dist/
+backend/src/main/webapp/index.html
+backend/src/main/webapp/assets/
+backend/src/main/webapp/favicon.ico
+*.war
+
+# Runtime-generated files
+**/upload/
+**/uploads/
+**/logs/
+**/log/
+*.log
+
+# Local archives
+*.zip
+/*.txt
+
+# IDE and operating-system files
+.idea/
+backend/.idea/
+*.iml
+.vscode/
+.DS_Store
