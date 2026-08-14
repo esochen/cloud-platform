@@ -1,5 +1,7 @@
 # CloudPlatform 云文档平台
 
+[![CI](https://github.com/esochen/cloud-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/esochen/cloud-platform/actions/workflows/ci.yml)
+
 CloudPlatform 是一个基于原生 Java Web 技术构建的云文档与协作知识库平台。项目保留 Servlet + JDBC + MVC 架构，覆盖用户认证、公开/私有知识库、协作管理员、Markdown 文章以及围绕文章的互动能力，适合作为 Java Web 学习项目、课程设计和简历项目展示。
 
 ## 技术栈
